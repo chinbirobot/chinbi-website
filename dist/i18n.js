@@ -26,7 +26,7 @@ const translations = {
     prodP: 'A full-size four-legged robot designed, machined, and programmed in Vietnam — with direct local support from the team that built it.',
     prodRenderCap: 'Chinbi V2 · Blender render of the actual CAD model',
     prodPriceLabel: 'PRICE PER ROBOT',
-    prodPriceHtml: '200,000,000 VND <span class="unit">(~US$8K)</span>',
+    prodPriceHtml: '400,000,000 VND <span class="unit">(~US$16K)</span>',
     prodPriceSub: 'One complete robot, about 30 kg — everything below is included.',
     prodInc1: '12 QDD actuators (3 per leg, 120 Nm torque each)',
     prodInc2: 'NVIDIA Jetson Orin Nano 8 GB onboard AI computer',
@@ -144,10 +144,10 @@ const translations = {
     policyCard2P: 'Most domestic “robotics companies” import and distribute robots from China. Very few own the full stack — mechanical, electronics, control, AI — and manufacture locally.',
 
     label08: '07 / COMPETITIVE POSITION',
-    compH2: 'Same class of robot — about one-sixth the price of Unitree A2, one-eighth of Spot.',
+    compH2: 'Same class of robot — about one-third the price of Unitree A2, one-quarter of Spot.',
     compP: 'We win on local price, on-the-ground support, and owning the technology — not on raw spec sheets.',
     compTh1: 'Criteria', compTh2: 'Chinbi', compTh3: 'Unitree A2', compTh4: 'Boston Dynamics Spot',
-    compR1Name: 'Price (comparable class)', compR1Chinbi: '200M VND (~US$8K)', compR1A2: '~1.3B VND (~US$52K)', compR1Spot: '~1.7B VND (~US$68K)',
+    compR1Name: 'Price (comparable class)', compR1Chinbi: '400M VND (~US$16K)', compR1A2: '~1.3B VND (~US$52K)', compR1Spot: '~1.7B VND (~US$68K)',
     compR2Name: 'Event rental service', compR2Chinbi: '~15–25M VND/event, with technician', compR2A2: 'No such service', compR2Spot: 'No such service',
     compR3Name: 'Local support & customization', compR3Chinbi: 'Direct, full-stack', compR3A2: 'Through a distributor', compR3Spot: 'Very limited',
     compR4Name: 'Firmware / control ownership', compR4Chinbi: 'Yes — custom-written', compR4A2: 'No (closed)', compR4Spot: 'No (closed)',
@@ -231,7 +231,7 @@ const translations = {
 
     contactRoleL: 'Role', contactRoleV: 'Founder — Chinbi Robotics',
     contactLocationL: 'Location', contactLocationV: 'Thái Nguyên, Vietnam',
-    contactStatusL: 'Orders', contactStatusV: 'Chinbi V2 · 200M VND per robot',
+    contactStatusL: 'Orders', contactStatusV: 'Chinbi V2 · 400M VND per robot',
 
     closingH2: 'The next step<br>is being built.',
     closingButton: 'Explore Chinbi',
@@ -264,7 +264,7 @@ const translations = {
     prodP: 'Robot bốn chân cỡ lớn được thiết kế, gia công và lập trình tại Việt Nam — hỗ trợ kỹ thuật trực tiếp từ chính đội ngũ làm ra nó.',
     prodRenderCap: 'Chinbi V2 · ảnh render Blender từ mô hình CAD thật',
     prodPriceLabel: 'GIÁ BÁN MỖI ROBOT',
-    prodPriceHtml: '200.000.000 VNĐ <span class="unit">(200 triệu đồng / 1 con)</span>',
+    prodPriceHtml: '400.000.000 VNĐ <span class="unit">(400 triệu đồng / 1 con)</span>',
     prodPriceSub: 'Một robot hoàn chỉnh, nặng khoảng 30 kg — gồm đầy đủ các mục dưới đây.',
     prodInc1: '12 động cơ QDD (3 động cơ mỗi chân, mô-men xoắn 120 Nm mỗi động cơ)',
     prodInc2: 'Máy tính AI NVIDIA Jetson Orin Nano 8 GB gắn trên robot',
@@ -382,10 +382,10 @@ const translations = {
     policyCard2P: 'Phần lớn "công ty robot" trong nước hiện nhập khẩu và phân phối robot Trung Quốc. Rất ít đơn vị làm chủ toàn bộ chuỗi — cơ khí, điện tử, điều khiển, AI — và sản xuất trong nước.',
 
     label08: '07 / VỊ THẾ CẠNH TRANH',
-    compH2: 'Cùng phân khúc robot — giá bằng khoảng một phần sáu Unitree A2, một phần tám Boston Dynamics Spot.',
+    compH2: 'Cùng phân khúc robot — giá bằng khoảng một phần ba Unitree A2, một phần tư Boston Dynamics Spot.',
     compP: 'Chinbi thắng nhờ giá nội địa, hỗ trợ tại chỗ và làm chủ công nghệ — không phải nhờ thông số kỹ thuật thuần tuý.',
     compTh1: 'Tiêu chí', compTh2: 'Chinbi', compTh3: 'Unitree A2', compTh4: 'Boston Dynamics Spot',
-    compR1Name: 'Giá bán (cùng phân khúc)', compR1Chinbi: '200 triệu VNĐ', compR1A2: '~1,3 tỷ VNĐ', compR1Spot: '~1,7 tỷ VNĐ',
+    compR1Name: 'Giá bán (cùng phân khúc)', compR1Chinbi: '400 triệu VNĐ', compR1A2: '~1,3 tỷ VNĐ', compR1Spot: '~1,7 tỷ VNĐ',
     compR2Name: 'Dịch vụ cho thuê sự kiện', compR2Chinbi: '~15–25 triệu VNĐ/sự kiện, kèm kỹ thuật viên', compR2A2: 'Không có dịch vụ', compR2Spot: 'Không có dịch vụ',
     compR3Name: 'Hỗ trợ & tuỳ biến tại Việt Nam', compR3Chinbi: 'Trực tiếp, toàn chuỗi', compR3A2: 'Qua đại lý', compR3Spot: 'Rất hạn chế',
     compR4Name: 'Làm chủ firmware / điều khiển', compR4Chinbi: 'Có — tự viết', compR4A2: 'Không (đóng)', compR4Spot: 'Không (đóng)',
@@ -469,7 +469,7 @@ const translations = {
 
     contactRoleL: 'Vai trò', contactRoleV: 'Founder — Chinbi Robotics',
     contactLocationL: 'Vị trí', contactLocationV: 'Thái Nguyên, Việt Nam',
-    contactStatusL: 'Đặt hàng', contactStatusV: 'Chinbi V2 · 200 triệu VNĐ / con',
+    contactStatusL: 'Đặt hàng', contactStatusV: 'Chinbi V2 · 400 triệu VNĐ / con',
 
     closingH2: 'Bước tiến tiếp theo<br>đang được xây dựng.',
     closingButton: 'Khám phá Chinbi',
